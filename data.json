@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月9日 20:12（柏林时间 CET）",
-    "en": "Last updated: Dec 9, 2026 20:12 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 9일 20:12(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月9日 21:25（柏林时间 CET）",
+    "en": "Last updated: Dec 9, 2026 21:25 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 9일 21:25(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -3655,9 +3655,9 @@
       "events": [
         {
           "title": {
-            "zh": "柏林声援集会（暂定）",
-            "en": "Berlin solidarity demo (tentative)",
-            "ko": "베를린 연대 집회(잠정)"
+            "zh": "柏林 Anti-Asian Hate 活动",
+            "en": "Berlin Anti-Asian Hate event",
+            "ko": "베를린 Anti-Asian Hate 행사"
           },
           "date": {
             "zh": "12月12日（六）",
@@ -3665,30 +3665,30 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "12:00（CET）",
-            "en": "12:00 (CET)",
-            "ko": "12:00(CET)"
+            "zh": "大约 12:00（中午，CET）",
+            "en": "Around 12:00 (noon, CET)",
+            "ko": "약 12:00(정오, CET)"
           },
           "venue": {
-            "zh": "勃兰登堡门（Brandenburger Tor）",
-            "en": "Brandenburg Gate (Brandenburger Tor)",
-            "ko": "브란덴부르크 문(Brandenburger Tor)"
+            "zh": "Alexanderplatz → Unter den Linden → 勃兰登堡门（Brandenburger Tor），Berlin",
+            "en": "Alexanderplatz → Unter den Linden → Brandenburg Gate (Brandenburger Tor), Berlin",
+            "ko": "Alexanderplatz → Unter den Linden → 브란덴부르크 문(Brandenburger Tor), 베를린"
           },
           "org": {
-            "zh": "当地华人社区（网友私信提供，主办方未公开）",
-            "en": "Local Chinese community (shared via DM; organizer not public)",
-            "ko": "현지 중국계 커뮤니티(DM 제보, 주최 측 비공개)"
+            "zh": "大家自发组织，无主办组织名称（网友提供，小红书，待确认）",
+            "en": "Spontaneously organized by participants; no organizing group named (reader-provided via Xiaohongshu, unconfirmed)",
+            "ko": "참가자들이 자발적으로 조직, 주최 단체명 없음(이용자 제공, 샤오훙수, 확인 대기)"
           },
           "join": {
-            "zh": "暂定安排，尚无公开渠道；出发前请关注本页更新",
-            "en": "Tentative; no public channel yet — check this page for updates before you go",
-            "ko": "잠정 일정, 공개 채널 없음 — 출발 전 이 페이지 업데이트 확인"
+            "zh": "现场参加；帖子未写具体集合点和结束时间，出发前请看原帖",
+            "en": "Attend in person; the post gives no exact meeting point or end time — check the original post before you go",
+            "ko": "현장 참석; 게시물에 정확한 집합 장소와 종료 시간은 없음 — 출발 전 원문 확인"
           },
           "kind": "unconfirmed",
           "note": {
-            "zh": "待确认：仅见于网友私信，尚无公开帖子或新闻确认",
-            "en": "Unconfirmed: only from a reader's DM; no public post or news yet",
-            "ko": "확인 대기: 독자 DM 제보만 있음, 공개 게시물·뉴스 없음"
+            "zh": "待确认：公开小红书帖子（12月9日 16:40 发布）写明 12月12日（六）大约中午 12:00，地点写为 Alexanderplatz–Unter den Linden–勃兰登堡门，与此前网友私信提供的 12:00 勃兰登堡门一致。帖子称活动由大家自发组织。",
+            "en": "Unconfirmed: a public Xiaohongshu post (published Dec 9, 16:40) gives Sat Dec 12, around 12:00 noon, with the location written as Alexanderplatz–Unter den Linden–Brandenburg Gate, matching the 12:00 Brandenburg Gate details shared earlier by a reader via DM. The post says participants organized the event spontaneously.",
+            "ko": "확인 대기: 공개 샤오훙수 게시물(12월 9일 16:40 게시)에 12월 12일(토) 약 12:00(정오), 장소는 Alexanderplatz–Unter den Linden–브란덴부르크 문으로 적혀 있어, 앞서 독자가 DM으로 제보한 12:00 브란덴부르크 문 정보와 일치합니다. 게시물은 참가자들이 자발적으로 조직한 행사라고 밝히고 있습니다."
           }
         },
         {
@@ -3788,6 +3788,19 @@
             "en": "Shared by readers (Instagram comment/DM)",
             "ko": "독자 제보(Instagram 댓글/DM)"
           }
+        },
+        {
+          "title": {
+            "zh": "“🇩🇪12.12本周六 柏林Anti-Asian Hate活动”（Alexanderplatz–Unter den Linden–勃兰登堡门）",
+            "en": "“🇩🇪 12.12 This Saturday: Berlin Anti-Asian Hate event” (Alexanderplatz–Unter den Linden–Brandenburg Gate)",
+            "ko": "“🇩🇪 12.12 이번 토요일 베를린 Anti-Asian Hate 행사”(Alexanderplatz–Unter den Linden–브란덴부르크 문)"
+          },
+          "site": {
+            "zh": "小红书原帖（网友提供）",
+            "en": "Xiaohongshu post (shared by a reader)",
+            "ko": "샤오훙수 원문(이용자 제공)"
+          },
+          "href": "https://xhslink.com/o/5jhXURBye8o"
         }
       ]
     },
@@ -7590,9 +7603,9 @@
       "type": "bullets",
       "items": [
         {
-          "zh": "欧洲陆地：巴黎有两场——12月12日巴士底广场游行（暂定）和 12月13日共和国广场集会（见地图）。柏林：12月9日晚有 Threads 帖子提到“柏林的集会”，但还没找到公布日期和地点的帖子。法兰克福 12月11日烛光悼念会已加入地图。海德堡：悼念点 12月9日–16日 在俾斯麦广场旁喷泉开放（已确认），周六是否就地集会未定。网友提到杜塞尔多夫本周末有游行，巴塞罗那、米兰也有悼念或集会，但还没有找到公开的时间地点。鹿特丹只有询问。",
-          "en": "Continental Europe: Paris has two events, a Dec 12 march at Place de la Bastille (tentative) and a Dec 13 gathering at Place de la République (see map). Berlin: a Threads post on the evening of Dec 9 mentions \"the Berlin rally\", but no post with a date or place has been found yet. Frankfurt's Dec 11 candlelight vigil is now on the map. Heidelberg: a memorial point is open Dec 9–16 at the fountain next to Bismarckplatz (confirmed); a Saturday gathering is undecided. Users mention a Düsseldorf march this weekend and memorials or gatherings in Barcelona and Milan, but no public time or place has been found yet. Rotterdam: only questions.",
-          "ko": "유럽 대륙: 파리는 두 행사 — 12월 12일 바스티유 광장 행진(잠정)과 12월 13일 레퓌블리크 광장 집회(지도 참조). 베를린: 12월 9일 저녁 Threads 게시물에 '베를린 집회' 언급이 있으나 날짜·장소를 공개한 게시물은 아직 찾지 못했습니다. 프랑크푸르트 12월 11일 촛불 추모회를 지도에 추가했습니다. 하이델베르크: 비스마르크 광장 옆 분수 추모 공간 12월 9–16일 운영(확인됨), 토요일 집회는 미정. 뒤셀도르프 이번 주말 행진, 바르셀로나·밀라노 추모·집회 언급이 있으나 공개된 시간·장소는 아직 찾지 못했습니다. 로테르담은 문의뿐."
+          "zh": "欧洲陆地：巴黎有两场——12月12日巴士底广场游行（暂定）和 12月13日共和国广场集会（见地图）。柏林：一条公开小红书帖子写明 12月12日（六）大约中午 12:00 有 Anti-Asian Hate 活动，地点 Alexanderplatz–Unter den Linden–勃兰登堡门（由大家自发组织，待确认），已更新地图上的柏林条目。法兰克福 12月11日烛光悼念会已加入地图。海德堡：悼念点 12月9日–16日 在俾斯麦广场旁喷泉开放（已确认），周六是否就地集会未定。网友提到杜塞尔多夫本周末有游行，巴塞罗那、米兰也有悼念或集会，但还没有找到公开的时间地点。鹿特丹只有询问。",
+          "en": "Continental Europe: Paris has two events, a Dec 12 march at Place de la Bastille (tentative) and a Dec 13 gathering at Place de la République (see map). Berlin: a public Xiaohongshu post gives an Anti-Asian Hate event on Sat Dec 12, around 12:00 noon, at Alexanderplatz–Unter den Linden–Brandenburg Gate (organized spontaneously by participants, unconfirmed); the Berlin entry on the map has been updated. Frankfurt's Dec 11 candlelight vigil is now on the map. Heidelberg: a memorial point is open Dec 9–16 at the fountain next to Bismarckplatz (confirmed); a Saturday gathering is undecided. Users mention a Düsseldorf march this weekend and memorials or gatherings in Barcelona and Milan, but no public time or place has been found yet. Rotterdam: only questions.",
+          "ko": "유럽 대륙: 파리는 두 행사 — 12월 12일 바스티유 광장 행진(잠정)과 12월 13일 레퓌블리크 광장 집회(지도 참조). 베를린: 공개 샤오훙수 게시물에 12월 12일(토) 약 12:00(정오) Anti-Asian Hate 행사가 Alexanderplatz–Unter den Linden–브란덴부르크 문에서 열린다고 적혀 있습니다(참가자 자발적 조직, 확인 대기). 지도의 베를린 항목을 업데이트했습니다. 프랑크푸르트 12월 11일 촛불 추모회를 지도에 추가했습니다. 하이델베르크: 비스마르크 광장 옆 분수 추모 공간 12월 9–16일 운영(확인됨), 토요일 집회는 미정. 뒤셀도르프 이번 주말 행진, 바르셀로나·밀라노 추모·집회 언급이 있으나 공개된 시간·장소는 아직 찾지 못했습니다. 로테르담은 문의뿐."
         },
         {
           "zh": "日本：未找到任何集会，相关讨论只出现在 X 上。",
@@ -7633,6 +7646,21 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-09 21:25（柏林时间）",
+        "en": "2026-12-09 21:25 (Berlin time)",
+        "ko": "2026-12-09 21:25(베를린 시간)"
+      },
+      "zh": "柏林 12月12日（六）活动补充公开来源：一条小红书帖子写明大约中午 12:00，地点 Alexanderplatz–Unter den Linden–勃兰登堡门，由大家自发组织；条目改为“柏林 Anti-Asian Hate 活动”，仍标为待确认。",
+      "en": "Berlin Sat Dec 12 event: added a public source, a Xiaohongshu post giving around 12:00 noon at Alexanderplatz–Unter den Linden–Brandenburg Gate, organized spontaneously by participants; the entry is now titled “Berlin Anti-Asian Hate event” and remains unconfirmed.",
+      "ko": "베를린 12월 12일(토) 행사: 공개 출처 추가 — 샤오훙수 게시물에 약 12:00(정오), 장소 Alexanderplatz–Unter den Linden–브란덴부르크 문, 참가자 자발적 조직으로 적혀 있음. 항목 제목을 “베를린 Anti-Asian Hate 행사”로 변경, 여전히 확인 대기.",
+      "brief": {
+        "zh": "柏林 12月12日 Anti-Asian Hate 活动：\n补充公开小红书来源和路线",
+        "en": "Berlin Dec 12 Anti-Asian Hate event:\npublic Xiaohongshu source and route added",
+        "ko": "베를린 12월 12일 Anti-Asian Hate 행사:\n공개 샤오훙수 출처·경로 추가"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-09 20:12（柏林时间）",
