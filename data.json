@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月9日 13:04（柏林时间 CET）",
-    "en": "Last updated: Dec 9, 2026 13:04 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 9일 13:04(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月9日 16:04（柏林时间 CET）",
+    "en": "Last updated: Dec 9, 2026 16:04 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 9일 16:04(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -247,13 +247,13 @@
     }
   },
   "donations": {
-    "amount": 9533094,
+    "amount": 9660478,
     "currency": "USD",
-    "donors": 128086,
-    "asOf": "2026-12-09 13:04",
+    "donors": 129566,
+    "asOf": "2026-12-09 16:03",
     "timezone": "Europe/Berlin",
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
-    "source": "GoFundMe campaign data (current_amount 9533094 USD, donation_count 128086), read 2026-12-09 13:04 Berlin time",
+    "source": "GoFundMe campaign data (currentAmount 9660478 USD, donationCount 129566), read 2026-12-09 16:03 Berlin time",
     "labels": {
       "title": {
         "zh": "GoFundMe 当前捐款总额",
@@ -3178,14 +3178,14 @@
             "ko": "12월 13일(일)"
           },
           "time": {
-            "zh": "13:30 集合 · 13:50 出发 · 约 16:10 到达唐人街（伦敦时间）",
-            "en": "13:30 assemble · 13:50 set off · about 16:10 arrive at Chinatown (London time)",
-            "ko": "13:30 집결 · 13:50 출발 · 약 16:10 차이나타운 도착(런던 시간)"
+            "zh": "13:30 集合 · 13:50 出发 · 预计约 17:00 结束（伦敦时间）",
+            "en": "13:30 assemble · 13:50 set off · expected to end around 17:00 (London time)",
+            "ko": "13:30 집결 · 13:50 출발 · 약 17:00 종료 예정(런던 시간)"
           },
           "venue": {
-            "zh": "集合：美国驻伦敦大使馆外 → Vauxhall Bridge → Parliament Square → Whitehall → Trafalgar Square → 伦敦唐人街",
-            "en": "Assemble outside the US Embassy London → Vauxhall Bridge → Parliament Square → Whitehall → Trafalgar Square → London Chinatown",
-            "ko": "집결: 주영 미국대사관 앞 → Vauxhall Bridge → Parliament Square → Whitehall → Trafalgar Square → 런던 차이나타운"
+            "zh": "起点：美国驻英大使馆（33 Nine Elms Lane，Nine Elms 站附近）→ 终点：Whitehall 的 Richmond Terrace（唐宁街10号附近）",
+            "en": "Start: US Embassy London (33 Nine Elms Lane, near Nine Elms station) → End: Richmond Terrace, Whitehall (near 10 Downing Street)",
+            "ko": "출발: 주영 미국대사관(33 Nine Elms Lane, Nine Elms역 인근) → 도착: 화이트홀 Richmond Terrace(다우닝가 10번지 인근)"
           },
           "org": {
             "zh": "伦敦发起人（Threads 发帖人）；志愿者正在准备安全手册",
@@ -3199,13 +3199,31 @@
           },
           "kind": "upcoming",
           "note": {
-            "zh": "12月7日已向警方报备；帖子回复确认 12月13日照常举行，协调通过 WhatsApp 群进行；路线可能变更，以群内通知为准；据网友提供（Instagram 评论/私信），路线可能已更新为：13:30–13:50 美国大使馆出发 → Vauxhall Bridge → Tate Britain → Victoria Gardens → 议会广场 → 15:40–17:00 在 Richmond Terrace（唐宁街10号附近）结束（待确认，以群内通知为准）",
-            "en": "Police were notified on Dec 7; replies under the post confirm the Dec 13 march is going ahead, coordinated through the WhatsApp group; the route may change, so follow notices in the group; per a tip from the public (Instagram comment/DM), the route may have been updated: set off from the US Embassy 13:30–13:50 → Vauxhall Bridge → Tate Britain → Victoria Gardens → Parliament Square → end at Richmond Terrace (near 10 Downing Street) 15:40–17:00 (unconfirmed; follow the group notices)",
-            "ko": "12월 7일 경찰에 신고 완료; 게시물 댓글에서 12월 13일 행진 진행이 확인됨, 조정은 WhatsApp 그룹에서 진행; 경로는 바뀔 수 있으니 그룹 공지 확인; 시민 제보(Instagram 댓글/DM)에 따르면 경로가 변경되었을 수 있음: 13:30–13:50 미국 대사관 출발 → Vauxhall Bridge → Tate Britain → Victoria Gardens → 의회 광장 → 15:40–17:00 Richmond Terrace(다우닝가 10번지 인근)에서 종료(확인 대기, 그룹 공지 확인)"
+            "zh": "12月7日已向警方报备；新路线起终点已由公开报道确认（美国大使馆 → Richmond Terrace），沿途街道尚未公布，以 WhatsApp 群通知为准；主办方正在招募纠察、路线引导和急救志愿者",
+            "en": "Police were notified on Dec 7; the new start and end points are now confirmed by public reports (US Embassy → Richmond Terrace); the streets along the route have not been published yet, so follow notices in the WhatsApp group; organizers are recruiting stewards, route marshals and first aiders",
+            "ko": "12월 7일 경찰에 신고 완료; 새 경로의 출발·도착 지점이 공개 보도로 확인됨(미국 대사관 → Richmond Terrace); 중간 경로는 아직 공개되지 않았으니 WhatsApp 그룹 공지 확인; 주최 측이 질서 요원, 경로 안내, 응급 처치 자원봉사자를 모집 중"
           }
         }
       ],
       "sources": [
+        {
+          "title": {
+            "zh": "伦敦、曼彻斯特 12月13日悼念活动（起终点与时间）",
+            "en": "London and Manchester to hold 13 December memorials (start/end points and times)",
+            "ko": "런던·맨체스터 12월 13일 추모 행사(출발·도착 지점과 시간)"
+          },
+          "site": "LivinintheUK",
+          "href": "https://livinintheuk.com/archives/19210/jacky-liang-london-manchester-memorials/"
+        },
+        {
+          "title": {
+            "zh": "从纽约到欧洲：欧洲各地悼念活动汇总",
+            "en": "From New York to Europe: roundup of memorials across Europe",
+            "ko": "뉴욕에서 유럽까지: 유럽 각지 추모 행사 정리"
+          },
+          "site": "Dealmoon Germany",
+          "href": "https://www.dealmoon.de/793917.html"
+        },
         {
           "title": {
             "zh": "伦敦游行详细安排（作者置顶回复）",
@@ -5176,6 +5194,15 @@
             "ko": "Dealmoon 커뮤니티 정리글"
           },
           "href": "https://www.dealmoon.com/post/3283471"
+        },
+        {
+          "title": {
+            "zh": "伦敦、曼彻斯特 12月13日悼念活动",
+            "en": "London and Manchester to hold 13 December memorials",
+            "ko": "런던·맨체스터 12월 13일 추모 행사"
+          },
+          "site": "LivinintheUK",
+          "href": "https://livinintheuk.com/archives/19210/jacky-liang-london-manchester-memorials/"
         }
       ]
     },
@@ -5985,6 +6012,74 @@
             "ko": "GSM 뉴스"
           },
           "href": "https://gsmglobalnews.com/article/d20261209-liangrally22.html"
+        }
+      ]
+    },
+    {
+      "id": "stockholm",
+      "name": {
+        "zh": "斯德哥尔摩",
+        "en": "Stockholm",
+        "ko": "스톡홀름"
+      },
+      "country": {
+        "zh": "瑞典",
+        "en": "Sweden",
+        "ko": "스웨덴"
+      },
+      "region": "eu",
+      "lat": 59.3326,
+      "lng": 18.0649,
+      "kind": "prep",
+      "events": [
+        {
+          "title": {
+            "zh": "梁杰财悼念活动（筹备中）",
+            "en": "Memorial for Jacky Liang (in preparation)",
+            "ko": "량제차이 추모 행사(준비 중)"
+          },
+          "date": {
+            "zh": "待公布",
+            "en": "TBA",
+            "ko": "추후 공개"
+          },
+          "time": {
+            "zh": "待公布",
+            "en": "TBA",
+            "ko": "추후 공개"
+          },
+          "venue": {
+            "zh": "Sergels torg（地点待确认，正在申请中）",
+            "en": "Sergels torg (venue to be confirmed; permit being applied for)",
+            "ko": "Sergels torg(장소 확인 대기, 신청 중)"
+          },
+          "org": {
+            "zh": "未知",
+            "en": "Unknown",
+            "ko": "알 수 없음"
+          },
+          "join": {
+            "zh": "出发前请留意公开公告",
+            "en": "Watch for a public announcement before going",
+            "ko": "가기 전에 공개 공지를 확인하세요"
+          },
+          "kind": "prep",
+          "note": {
+            "zh": "欧洲活动汇总中列出，日期时间尚未公布",
+            "en": "Listed in a European events roundup; date and time not yet announced",
+            "ko": "유럽 행사 정리글에 등재됨; 날짜와 시간은 아직 발표되지 않음"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "从纽约到欧洲：欧洲各地悼念活动汇总",
+            "en": "From New York to Europe: roundup of memorials across Europe",
+            "ko": "뉴욕에서 유럽까지: 유럽 각지 추모 행사 정리"
+          },
+          "site": "Dealmoon Germany",
+          "href": "https://www.dealmoon.de/793917.html"
         }
       ]
     }
@@ -7289,6 +7384,21 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-09 16:03（柏林时间）",
+        "en": "2026-12-09 16:03 (Berlin time)",
+        "ko": "2026-12-09 16:03(베를린 시간)"
+      },
+      "zh": "伦敦 12月13日游行新路线起终点已获公开报道确认（美国大使馆 → Whitehall 的 Richmond Terrace，约 17:00 结束），不再标为待确认；新增瑞典斯德哥尔摩（Sergels torg，筹备中，日期待公布）。",
+      "en": "London Dec 13 march: new start and end points now confirmed by public reports (US Embassy → Richmond Terrace, Whitehall, ending around 17:00), no longer unconfirmed; added Stockholm, Sweden (Sergels torg, in preparation, date TBA).",
+      "ko": "런던 12월 13일 행진: 새 경로의 출발·도착 지점이 공개 보도로 확인됨(미국 대사관 → 화이트홀 Richmond Terrace, 약 17:00 종료), 더 이상 확인 대기 아님; 스웨덴 스톡홀름 추가(Sergels torg, 준비 중, 날짜 추후 공개).",
+      "brief": {
+        "zh": "伦敦新路线已确认；\n新增斯德哥尔摩（筹备中）",
+        "en": "London new route confirmed; added Stockholm (in preparation)",
+        "ko": "런던 새 경로 확인;\n스톡홀름 추가(준비 중)"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-09 13:04（柏林时间）",
