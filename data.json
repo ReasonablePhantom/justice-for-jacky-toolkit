@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月9日 10:05（柏林时间 CET）",
-    "en": "Last updated: Dec 9, 2026 10:05 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 9일 10:05(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月9日 13:04（柏林时间 CET）",
+    "en": "Last updated: Dec 9, 2026 13:04 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 9일 13:04(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -247,13 +247,13 @@
     }
   },
   "donations": {
-    "amount": 9363742,
+    "amount": 9533094,
     "currency": "USD",
-    "donors": 127130,
-    "asOf": "2026-12-09 10:04",
+    "donors": 128086,
+    "asOf": "2026-12-09 13:04",
     "timezone": "Europe/Berlin",
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
-    "source": "GoFundMe campaign data (current_amount 9363742 USD, donation_count 127130), read 2026-12-09 10:04 Berlin time",
+    "source": "GoFundMe campaign data (current_amount 9533094 USD, donation_count 128086), read 2026-12-09 13:04 Berlin time",
     "labels": {
       "title": {
         "zh": "GoFundMe 当前捐款总额",
@@ -572,6 +572,105 @@
         },
         {
           "title": {
+            "zh": "布鲁克林社区治安居民大会",
+            "en": "Brooklyn community safety town hall",
+            "ko": "브루클린 지역 치안 주민 회의"
+          },
+          "date": {
+            "zh": "12月9日（三）",
+            "en": "Wed, Dec 9",
+            "ko": "12월 9일(수)"
+          },
+          "time": {
+            "zh": "19:00（ET）",
+            "en": "19:00 (ET)",
+            "ko": "19:00(ET)"
+          },
+          "venue": {
+            "zh": "6023 Fort Hamilton Pkwy（布鲁克林）",
+            "en": "6023 Fort Hamilton Pkwy (Brooklyn)",
+            "ko": "6023 Fort Hamilton Pkwy(브루클린)"
+          },
+          "org": {
+            "zh": "纽约市议员庄文怡 Susan Zhuang 发起",
+            "en": "Called by NYC Council Member Susan Zhuang",
+            "ko": "뉴욕시의원 수전 좡(Susan Zhuang) 주최"
+          },
+          "join": {
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
+          },
+          "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "市政厅民众烛光悼念会",
+            "en": "People’s vigil at City Hall",
+            "ko": "시청 앞 시민 추모식"
+          },
+          "date": {
+            "zh": "12月10日（四）",
+            "en": "Thu, Dec 10",
+            "ko": "12월 10일(목)"
+          },
+          "time": {
+            "zh": "18:00（ET）",
+            "en": "18:00 (ET)",
+            "ko": "18:00(ET)"
+          },
+          "venue": {
+            "zh": "纽约市政厅前，242 Broadway（曼哈顿）",
+            "en": "In front of NYC City Hall, 242 Broadway (Manhattan)",
+            "ko": "뉴욕 시청 앞, 242 Broadway(맨해튼)"
+          },
+          "org": {
+            "zh": "当地社区团体（Instagram 公告）",
+            "en": "A local community collective (announced on Instagram)",
+            "ko": "지역 커뮤니티 단체(Instagram 공지)"
+          },
+          "join": {
+            "zh": "现场参加；欢迎带蜡烛和明信片",
+            "en": "Attend in person; candles and postcards welcome",
+            "ko": "현장 참석; 촛불과 엽서 환영"
+          },
+          "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "移民子女发起的烛光悼念会",
+            "en": "Vigil led by children of immigrants",
+            "ko": "이민자 자녀들이 이끄는 추모식"
+          },
+          "date": {
+            "zh": "12月11日（五）",
+            "en": "Fri, Dec 11",
+            "ko": "12월 11일(금)"
+          },
+          "time": {
+            "zh": "18:00（ET）",
+            "en": "18:00 (ET)",
+            "ko": "18:00(ET)"
+          },
+          "venue": {
+            "zh": "45 街与 Fort Hamilton Parkway 之间（D 线 Fort Hamilton Pkwy 站，布鲁克林）",
+            "en": "Between 45th St and Fort Hamilton Parkway (D train to Fort Hamilton Pkwy, Brooklyn)",
+            "ko": "45번가와 Fort Hamilton Parkway 사이(D선 Fort Hamilton Pkwy역, 브루클린)"
+          },
+          "org": {
+            "zh": "纽约移民子女社区团体",
+            "en": "A community group of children of immigrants in NYC",
+            "ko": "뉴욕 이민자 자녀 커뮤니티 모임"
+          },
+          "join": {
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
+          },
+          "kind": "upcoming"
+        },
+        {
+          "title": {
             "zh": "National Jacky Liang Day（全美梁杰财纪念日）纽约站",
             "en": "National Jacky Liang Day — New York",
             "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 뉴욕"
@@ -726,6 +825,32 @@
             "ko": "X 원문"
           },
           "href": "https://x.com/lucia456654/status/2130529236326940906"
+        },
+        {
+          "title": {
+            "zh": "GSM：12月12日全美27场集会时间地点汇总",
+            "en": "GSM: times and venues of 27 US rallies on Dec 12",
+            "ko": "GSM: 12월 12일 미국 27개 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "GSM 新闻",
+            "en": "GSM News",
+            "ko": "GSM 뉴스"
+          },
+          "href": "https://groupstarmedia.com/article/d20261209-liangrally22.html"
+        },
+        {
+          "title": {
+            "zh": "12月10日、11日纽约悼念会汇总",
+            "en": "Roundup of NYC vigils on Dec 10 and 11",
+            "ko": "12월 10·11일 뉴욕 추모식 정리"
+          },
+          "site": {
+            "zh": "独立摄影记者博客",
+            "en": "Independent photojournalist blog",
+            "ko": "독립 사진기자 블로그"
+          },
+          "href": "https://www.javiersoriano.com/2026/12/08/jie-cai-liang/"
         }
       ]
     },
@@ -1306,6 +1431,39 @@
         },
         {
           "title": {
+            "zh": "“Walk for Jacky Liang” 城市徒步",
+            "en": "“Walk for Jacky Liang” city walk",
+            "ko": "“Walk for Jacky Liang” 시티 워크"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "9:00–17:00（PT）",
+            "en": "9:00–17:00 (PT)",
+            "ko": "9:00–17:00(PT)"
+          },
+          "venue": {
+            "zh": "Crissy Field 集合",
+            "en": "Gather at Crissy Field",
+            "ko": "Crissy Field 집결"
+          },
+          "org": {
+            "zh": "当地社区（全美集会主办方公布）",
+            "en": "Local community (listed by the nationwide rally organizers)",
+            "ko": "지역 커뮤니티(전미 집회 주최 측 발표)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        },
+        {
+          "title": {
             "zh": "社区烛光悼念会",
             "en": "Community candlelight vigil",
             "ko": "지역 촛불 추모회"
@@ -1379,6 +1537,19 @@
             "ko": "Dealmoon 커뮤니티 정리글"
           },
           "href": "https://www.dealmoon.com/post/3283471"
+        },
+        {
+          "title": {
+            "zh": "GSM：12月12日全美27场集会时间地点汇总",
+            "en": "GSM: times and venues of 27 US rallies on Dec 12",
+            "ko": "GSM: 12월 12일 미국 27개 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "GSM 新闻",
+            "en": "GSM News",
+            "ko": "GSM 뉴스"
+          },
+          "href": "https://gsmglobalnews.com/article/d20261209-liangrally22.html"
         }
       ]
     },
@@ -3028,9 +3199,9 @@
           },
           "kind": "upcoming",
           "note": {
-            "zh": "12月7日已向警方报备；帖子回复确认 12月13日照常举行，协调通过 WhatsApp 群进行；路线可能变更，以群内通知为准",
-            "en": "Police were notified on Dec 7; replies under the post confirm the Dec 13 march is going ahead, coordinated through the WhatsApp group; the route may change, so follow notices in the group",
-            "ko": "12월 7일 경찰에 신고 완료; 게시물 댓글에서 12월 13일 행진 진행이 확인됨, 조정은 WhatsApp 그룹에서 진행; 경로는 바뀔 수 있으니 그룹 공지 확인"
+            "zh": "12月7日已向警方报备；帖子回复确认 12月13日照常举行，协调通过 WhatsApp 群进行；路线可能变更，以群内通知为准；据网友提供（Instagram 评论/私信），路线可能已更新为：13:30–13:50 美国大使馆出发 → Vauxhall Bridge → Tate Britain → Victoria Gardens → 议会广场 → 15:40–17:00 在 Richmond Terrace（唐宁街10号附近）结束（待确认，以群内通知为准）",
+            "en": "Police were notified on Dec 7; replies under the post confirm the Dec 13 march is going ahead, coordinated through the WhatsApp group; the route may change, so follow notices in the group; per a tip from the public (Instagram comment/DM), the route may have been updated: set off from the US Embassy 13:30–13:50 → Vauxhall Bridge → Tate Britain → Victoria Gardens → Parliament Square → end at Richmond Terrace (near 10 Downing Street) 15:40–17:00 (unconfirmed; follow the group notices)",
+            "ko": "12월 7일 경찰에 신고 완료; 게시물 댓글에서 12월 13일 행진 진행이 확인됨, 조정은 WhatsApp 그룹에서 진행; 경로는 바뀔 수 있으니 그룹 공지 확인; 시민 제보(Instagram 댓글/DM)에 따르면 경로가 변경되었을 수 있음: 13:30–13:50 미국 대사관 출발 → Vauxhall Bridge → Tate Britain → Victoria Gardens → 의회 광장 → 15:40–17:00 Richmond Terrace(다우닝가 10번지 인근)에서 종료(확인 대기, 그룹 공지 확인)"
           }
         }
       ],
@@ -5749,6 +5920,73 @@
           "href": "https://ucausa.org/national-rally"
         }
       ]
+    },
+    {
+      "id": "nashua",
+      "name": {
+        "zh": "新罕布什尔州纳舒厄",
+        "en": "Nashua, New Hampshire",
+        "ko": "뉴햄프셔 내슈아"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 42.765,
+      "lng": -71.468,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "梁杰财悼念集会",
+            "en": "Memorial rally for Jacky Liang",
+            "ko": "재키 량 추모 집회"
+          },
+          "date": {
+            "zh": "12月13日（日）",
+            "en": "Sun, Dec 13",
+            "ko": "12월 13일(일)"
+          },
+          "time": {
+            "zh": "13:00（ET）",
+            "en": "13:00 (ET)",
+            "ko": "13:00(ET)"
+          },
+          "venue": {
+            "zh": "纳舒厄市政厅前",
+            "en": "In front of Nashua City Hall",
+            "ko": "내슈아 시청 앞"
+          },
+          "org": {
+            "zh": "当地社区（全美集会主办方公布）",
+            "en": "Local community (listed by the nationwide rally organizers)",
+            "ko": "지역 커뮤니티(전미 집회 주최 측 발표)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "GSM：12月12日全美27场集会时间地点汇总",
+            "en": "GSM: times and venues of 27 US rallies on Dec 12",
+            "ko": "GSM: 12월 12일 미국 27개 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "GSM 新闻",
+            "en": "GSM News",
+            "ko": "GSM 뉴스"
+          },
+          "href": "https://gsmglobalnews.com/article/d20261209-liangrally22.html"
+        }
+      ]
     }
   ],
   "footer": {
@@ -7051,6 +7289,21 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-09 13:04（柏林时间）",
+        "en": "2026-12-09 13:04 (Berlin time)",
+        "ko": "2026-12-09 13:04(베를린 시간)"
+      },
+      "zh": "新增新罕布什尔州纳舒厄（12月13日 13:00 市政厅前）；旧金山新增 12月12日 “Walk for Jacky Liang” 城市徒步（9:00–17:00 Crissy Field）；纽约新增 12月9日布鲁克林治安居民大会、12月10日市政厅烛光悼念会、12月11日 Fort Hamilton Pkwy 烛光悼念会；伦敦 12月13日游行补充网友提供的新路线（待确认）。",
+      "en": "Added Nashua, NH (Dec 13, 13:00, City Hall); San Francisco: “Walk for Jacky Liang” city walk on Dec 12 (9:00–17:00, Crissy Field); New York: Brooklyn safety town hall (Dec 9), City Hall vigil (Dec 10) and Fort Hamilton Pkwy vigil (Dec 11); London Dec 13 march: possible new route from a public tip (unconfirmed).",
+      "ko": "뉴햄프셔 내슈아 추가(12월 13일 13:00 시청 앞); 샌프란시스코: 12월 12일 “Walk for Jacky Liang” 시티 워크(9:00–17:00 Crissy Field); 뉴욕: 12월 9일 브루클린 치안 주민 회의, 12월 10일 시청 추모식, 12월 11일 Fort Hamilton Pkwy 추모식 추가; 런던 12월 13일 행진: 시민 제보에 따른 새 경로(확인 대기).",
+      "brief": {
+        "zh": "新增纳舒厄、旧金山城市徒步；\n纽约新增 3 场活动；伦敦路线更新（待确认）",
+        "en": "Added Nashua, SF city walk; 3 more NYC events; London route update (unconfirmed)",
+        "ko": "내슈아·SF 시티 워크 추가;\n뉴욕 행사 3건 추가; 런던 경로 업데이트(확인 대기)"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-09 10:05（柏林时间）",
