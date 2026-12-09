@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月9日 16:04（柏林时间 CET）",
-    "en": "Last updated: Dec 9, 2026 16:04 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 9일 16:04(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月9日 19:05（柏林时间 CET）",
+    "en": "Last updated: Dec 9, 2026 19:05 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 9일 19:05(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -247,13 +247,13 @@
     }
   },
   "donations": {
-    "amount": 9660478,
+    "amount": 9843149,
     "currency": "USD",
-    "donors": 129566,
-    "asOf": "2026-12-09 16:03",
+    "donors": 131783,
+    "asOf": "2026-12-09 19:05",
     "timezone": "Europe/Berlin",
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
-    "source": "GoFundMe campaign data (currentAmount 9660478 USD, donationCount 129566), read 2026-12-09 16:03 Berlin time",
+    "source": "GoFundMe campaign page (raised 9843149 USD, 131783 donors), read 2026-12-09 19:05 Berlin time",
     "labels": {
       "title": {
         "zh": "GoFundMe 当前捐款总额",
@@ -1495,6 +1495,39 @@
             "en": "SF Chronicle reported more than 50 attendees",
             "ko": "SF Chronicle: 50여 명 참석"
           }
+        },
+        {
+          "title": {
+            "zh": "StopCrimeSF 邀请：为梁杰财游行",
+            "en": "StopCrimeSF invitation: march in honor of Jacky Liang",
+            "ko": "StopCrimeSF 초대: 재키 량을 기리는 행진"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "11:00 集合，11:30 出发（PT）",
+            "en": "Gather 11:00, march 11:30 (PT)",
+            "ko": "11:00 집결, 11:30 행진 출발(PT)"
+          },
+          "venue": {
+            "zh": "市政厅 Polk Street 台阶 → Embarcadero Plaza",
+            "en": "City Hall Polk Street Steps → Embarcadero Plaza",
+            "ko": "시청 Polk Street 계단 → Embarcadero Plaza"
+          },
+          "org": {
+            "zh": "StopCrimeSF 转发的游行邀请",
+            "en": "March invitation shared by StopCrimeSF",
+            "ko": "StopCrimeSF가 공유한 행진 초대"
+          },
+          "join": {
+            "zh": "现场参加；出发前以主办方最新通知为准",
+            "en": "Attend in person; check the organizers' latest notice before you go",
+            "ko": "현장 참석; 출발 전 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -1550,6 +1583,19 @@
             "ko": "GSM 뉴스"
           },
           "href": "https://gsmglobalnews.com/article/d20261209-liangrally22.html"
+        },
+        {
+          "title": {
+            "zh": "X 公开帖子：StopCrimeSF 12月12日游行邀请",
+            "en": "Public post on X: StopCrimeSF Dec 12 march invitation",
+            "ko": "X 공개 게시물: StopCrimeSF 12월 12일 행진 초대"
+          },
+          "site": {
+            "zh": "X",
+            "en": "X",
+            "ko": "X"
+          },
+          "href": "https://x.com/i/status/2130716913223540758"
         }
       ]
     },
@@ -4698,6 +4744,39 @@
             "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
           "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "亚裔社区悼念及反暴力集会（韩、越、华等社区联合）",
+            "en": "Asian community memorial and anti-violence rally (Korean, Vietnamese, Chinese and other communities)",
+            "ko": "재키 리앙 추모 및 폭력 규탄 집회(한국·베트남·중국 등 아시아계 공동)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "14:00 起（ET）",
+            "en": "From 14:00 (ET)",
+            "ko": "14:00부터(ET)"
+          },
+          "venue": {
+            "zh": "亚特兰大市中心 Liberty Plaza（佐治亚州议会大厦后方）",
+            "en": "Liberty Plaza, downtown Atlanta (behind the Georgia State Capitol)",
+            "ko": "애틀랜타 다운타운 리버티 광장(주정부 청사 뒤편)"
+          },
+          "org": {
+            "zh": "韩美友好协会等亚裔社区团体",
+            "en": "Korean-American Friendship Association and other Asian community groups",
+            "ko": "한미우호협회 등 아시아계 커뮤니티 단체"
+          },
+          "join": {
+            "zh": "现场参加；出发前以主办方最新通知为准",
+            "en": "Attend in person; check the organizers' latest notice before you go",
+            "ko": "현장 참석; 출발 전 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -4713,6 +4792,19 @@
             "ko": "Dealmoon 커뮤니티 정리글"
           },
           "href": "https://www.dealmoon.com/post/3283471"
+        },
+        {
+          "title": {
+            "zh": "韩国日报亚特兰大：12日 Liberty Plaza 悼念集会",
+            "en": "Korea Daily Atlanta: Dec 12 memorial rally at Liberty Plaza",
+            "ko": "한국일보 애틀랜타: 12일 리버티 광장 추모 집회"
+          },
+          "site": {
+            "zh": "韩国日报亚特兰大",
+            "en": "The Korea Daily Atlanta",
+            "ko": "한국일보 애틀랜타"
+          },
+          "href": "https://higoodday.com/news/1018796"
         }
       ]
     },
@@ -5240,9 +5332,9 @@
             "ko": "미공개(곧 공개)"
           },
           "venue": {
-            "zh": "未公布（详情即将公布）",
-            "en": "Not announced (details coming soon)",
-            "ko": "미공개(곧 공개)"
+            "zh": "据 X 上公开帖子：从科罗拉多州议会大厦出发，游行至 Coors Field（具体时间未公布）",
+            "en": "Per a public post on X: starts at the Colorado State Capitol and marches to Coors Field (time not yet announced)",
+            "ko": "X 공개 게시물 기준: 콜로라도 주의회 의사당에서 출발해 쿠어스 필드(Coors Field)까지 행진(시간 미공개)"
           },
           "org": {
             "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
@@ -5254,7 +5346,12 @@
             "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
             "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
           },
-          "kind": "tbd"
+          "kind": "tbd",
+          "note": {
+            "zh": "路线仅见于社交媒体帖子，UCA 页面仍显示“详情即将公布”",
+            "en": "Route only seen in a social media post; the UCA page still says “details coming soon”",
+            "ko": "경로는 SNS 게시물에서만 확인됨; UCA 페이지는 아직 “곧 공개” 표시"
+          }
         }
       ],
       "sources": [
@@ -5270,6 +5367,19 @@
             "ko": "미국화인연맹 UCA"
           },
           "href": "https://ucausa.org/national-rally"
+        },
+        {
+          "title": {
+            "zh": "X 公开帖子：丹佛游行路线（州议会大厦 → Coors Field）",
+            "en": "Public post on X: Denver march route (State Capitol → Coors Field)",
+            "ko": "X 공개 게시물: 덴버 행진 경로(주의회 의사당 → 쿠어스 필드)"
+          },
+          "site": {
+            "zh": "X",
+            "en": "X",
+            "ko": "X"
+          },
+          "href": "https://x.com/i/status/2130714147751166034"
         }
       ]
     },
@@ -5288,7 +5398,7 @@
       "region": "na",
       "lat": 28.538,
       "lng": -81.379,
-      "kind": "tbd",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
@@ -5302,26 +5412,26 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未公布（详情即将公布）",
-            "en": "Not announced (details coming soon)",
-            "ko": "미공개(곧 공개)"
+            "zh": "14:00–16:00（ET）",
+            "en": "14:00–16:00 (ET)",
+            "ko": "14:00–16:00(ET)"
           },
           "venue": {
-            "zh": "未公布（详情即将公布）",
-            "en": "Not announced (details coming soon)",
-            "ko": "미공개(곧 공개)"
+            "zh": "奥兰多市政厅 Orlando City Hall，400 S Orange Ave",
+            "en": "Orlando City Hall, 400 S Orange Ave",
+            "ko": "올랜도 시청(Orlando City Hall), 400 S Orange Ave"
           },
           "org": {
-            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
-            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
-            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+            "zh": "美国华人联盟 UCA 发起（National Jacky Liang Day 响应城市）",
+            "en": "Initiated by the United Chinese Americans (UCA) (part of National Jacky Liang Day)",
+            "ko": "미국화인연맹 UCA 주도(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
-            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
-            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
           },
-          "kind": "tbd"
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -5757,7 +5867,7 @@
       "region": "na",
       "lat": 43.073,
       "lng": -89.401,
-      "kind": "tbd",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
@@ -5771,26 +5881,26 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未公布（详情即将公布）",
-            "en": "Not announced (details coming soon)",
-            "ko": "미공개(곧 공개)"
+            "zh": "12:00（CT）",
+            "en": "12:00 (CT)",
+            "ko": "12:00(CT)"
           },
           "venue": {
-            "zh": "未公布（详情即将公布）",
-            "en": "Not announced (details coming soon)",
-            "ko": "미공개(곧 공개)"
+            "zh": "麦迪逊市中心，122 W Washington Ave #250",
+            "en": "Downtown Madison, 122 W Washington Ave #250",
+            "ko": "매디슨 다운타운, 122 W Washington Ave #250"
           },
           "org": {
-            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
-            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
-            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+            "zh": "美国华人联盟 UCA 发起（National Jacky Liang Day 响应城市）",
+            "en": "Initiated by the United Chinese Americans (UCA) (part of National Jacky Liang Day)",
+            "ko": "미국화인연맹 UCA 주도(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
-            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
-            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
           },
-          "kind": "tbd"
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -7384,6 +7494,21 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-09 19:05（柏林时间）",
+        "en": "2026-12-09 19:05 (Berlin time)",
+        "ko": "2026-12-09 19:05(베를린 시간)"
+      },
+      "zh": "麦迪逊、奥兰多公布集会时间地点（12月12日：麦迪逊 12:00 市中心；奥兰多 14:00–16:00 市政厅）；旧金山新增 StopCrimeSF 游行（11:30 市政厅 → Embarcadero Plaza）；亚特兰大新增 Liberty Plaza 亚裔社区集会（14:00）；丹佛补充游行路线（州议会大厦 → Coors Field，时间待公布）。",
+      "en": "Madison and Orlando announced times and places (Dec 12: Madison 12:00 downtown; Orlando 14:00–16:00 City Hall); San Francisco adds a StopCrimeSF march (11:30, City Hall → Embarcadero Plaza); Atlanta adds an Asian community rally at Liberty Plaza (14:00); Denver march route added (State Capitol → Coors Field, time TBA).",
+      "ko": "매디슨·올랜도 집회 시간·장소 공개(12월 12일: 매디슨 12:00 다운타운, 올랜도 14:00–16:00 시청); 샌프란시스코 StopCrimeSF 행진 추가(11:30 시청 → Embarcadero Plaza); 애틀랜타 리버티 광장 아시아계 집회 추가(14:00); 덴버 행진 경로 추가(주의회 의사당 → 쿠어스 필드, 시간 추후 공개).",
+      "brief": {
+        "zh": "麦迪逊、奥兰多公布详情；\n旧金山、亚特兰大新增集会",
+        "en": "Madison & Orlando details; new SF and Atlanta rallies",
+        "ko": "매디슨·올랜도 세부 공개;\n샌프란시스코·애틀랜타 집회 추가"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-09 16:03（柏林时间）",
