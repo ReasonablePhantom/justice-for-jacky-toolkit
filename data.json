@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月9日 21:25（柏林时间 CET）",
-    "en": "Last updated: Dec 9, 2026 21:25 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 9일 21:25(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月10日 07:07（柏林时间 CET）",
+    "en": "Last updated: Dec 10, 2026 07:07 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 10일 07:07(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -247,13 +247,13 @@
     }
   },
   "donations": {
-    "amount": 9843149,
+    "amount": 10560749,
     "currency": "USD",
-    "donors": 131783,
-    "asOf": "2026-12-09 19:05",
+    "donors": 140751,
+    "asOf": "2026-12-10 07:07",
     "timezone": "Europe/Berlin",
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
-    "source": "GoFundMe campaign page (raised 9843149 USD, 131783 donors), read 2026-12-09 19:05 Berlin time",
+    "source": "GoFundMe campaign page (raised 10560749 USD, 140751 donors), read 2026-12-10 07:07 Berlin time",
     "labels": {
       "title": {
         "zh": "GoFundMe 当前捐款总额",
@@ -1324,19 +1324,19 @@
             "ko": "12월 5일(토)"
           },
           "time": {
-            "zh": "未知",
-            "en": "Unknown",
-            "ko": "알 수 없음"
+            "zh": "13:00（CT）",
+            "en": "13:00 (CT)",
+            "ko": "13:00(CT)"
           },
           "venue": {
-            "zh": "芝加哥唐人街",
-            "en": "Chicago Chinatown",
-            "ko": "시카고 차이나타운"
+            "zh": "Allen Lee Plaza（“You Are Beautiful” 雕塑处），2301 S Wentworth Ave，和平集会后游行至华埠广场",
+            "en": "Allen Lee Plaza (“You Are Beautiful”), 2301 S Wentworth Ave; peace rally, then march to Chinatown Square",
+            "ko": "Allen Lee Plaza(“You Are Beautiful”), 2301 S Wentworth Ave; 평화 집회 후 차이나타운 광장까지 행진"
           },
           "org": {
-            "zh": "未知；Chinese Crisis Responder 会长现场发言",
-            "en": "Unknown; the president of Chinese Crisis Responder spoke on site",
-            "ko": "알 수 없음; Chinese Crisis Responder 회장이 현장에서 발언"
+            "zh": "大芝加哥华人协会（CAAGC）、UCA 伊利诺伊及芝加哥社区组织",
+            "en": "Chinese American Association of Greater Chicago (CAAGC), UCA Illinois and Chicago community organizations",
+            "ko": "대시카고 화인협회(CAAGC), UCA 일리노이 및 시카고 커뮤니티 단체"
           },
           "join": {
             "zh": "已结束",
@@ -4252,9 +4252,9 @@
           },
           "kind": "upcoming",
           "note": {
-            "zh": "两个来源时间不一致，出发前请确认；协调人帖子称 Tony Moon 将在此发言",
-            "en": "The two sources give different times, so check before you go; the coordinator's post says Tony Moon will speak here",
-            "ko": "두 출처의 시간이 달라 출발 전 확인 필요; 코디네이터 게시물에 따르면 Tony Moon이 이곳에서 발언 예정"
+            "zh": "两个来源时间不一致，出发前请确认；Tony Moon 12月10日发帖称未获准在此发言、不再前来",
+            "en": "The two sources give different times, so check before you go; Tony Moon posted on Dec 10 that he was not allowed to speak here and will not come",
+            "ko": "두 출처의 시간이 달라 출발 전 확인 필요; Tony Moon은 12월 10일 이곳에서 발언이 허용되지 않아 오지 않는다고 게시"
           }
         }
       ],
@@ -4284,6 +4284,15 @@
             "ko": "X 원문"
           },
           "href": "https://x.com/michelle_z21331/status/2130506578780438674"
+        },
+        {
+          "title": {
+            "zh": "Tony Moon：未获准在 Princeton、布鲁克林活动发言，行程取消",
+            "en": "Tony Moon: not allowed to speak at Princeton or Brooklyn events; trip off",
+            "ko": "Tony Moon: Princeton·브루클린 행사 발언 불허, 방문 취소"
+          },
+          "site": "X",
+          "href": "https://x.com/RoofKorean7/status/2130871165971574993"
         }
       ]
     },
@@ -6344,6 +6353,840 @@
           "href": "https://www.threads.com/@soy_ariaa/post/DgvSqpsCD6I"
         }
       ]
+    },
+    {
+      "id": "huntsville",
+      "name": {
+        "zh": "亨茨维尔（阿拉巴马）",
+        "en": "Huntsville, Alabama",
+        "ko": "앨라배마 헌츠빌"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 34.73,
+      "lng": -86.586,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）亨茨维尔站",
+            "en": "National Jacky Liang Day — Huntsville, Alabama",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 헌츠빌"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "15:30–17:30（CT）",
+            "en": "15:30–17:30 (CT)",
+            "ko": "15:30–17:30(CT)"
+          },
+          "venue": {
+            "zh": "Madison County Courthouse Plaza，100 North Side Square",
+            "en": "Madison County Courthouse Plaza, 100 North Side Square",
+            "ko": "Madison County Courthouse Plaza, 100 North Side Square"
+          },
+          "org": {
+            "zh": "亨茨维尔华人协会（HCA）发起",
+            "en": "Organized by the Huntsville Chinese Association (HCA)",
+            "ko": "헌츠빌 화인협회(HCA) 주최"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "chandler",
+      "name": {
+        "zh": "钱德勒（亚利桑那，大凤凰城）",
+        "en": "Chandler, Arizona (Greater Phoenix)",
+        "ko": "애리조나 챈들러(피닉스 광역권)"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 33.303,
+      "lng": -111.841,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）钱德勒（大凤凰城）站",
+            "en": "National Jacky Liang Day — Chandler, Arizona",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 챈들러"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "8:30 集合，9:00 开始游行（MST）",
+            "en": "Gather 8:30, march starts 9:00 (MST)",
+            "ko": "8:30 집결, 9:00 행진 시작(MST)"
+          },
+          "venue": {
+            "zh": "Chandler 市政厅，175 S Arizona Ave",
+            "en": "Chandler City Hall, 175 S Arizona Ave",
+            "ko": "챈들러 시청, 175 S Arizona Ave"
+          },
+          "org": {
+            "zh": "亚省美国华人联盟（UCA AZ）及大凤凰城各侨团、社区组织",
+            "en": "UCA Arizona and Greater Phoenix community organizations",
+            "ko": "UCA 애리조나 및 피닉스 광역권 커뮤니티 단체"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "sacramento",
+      "name": {
+        "zh": "萨克拉门托（加州）",
+        "en": "Sacramento, California",
+        "ko": "캘리포니아 새크라멘토"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 38.576,
+      "lng": -121.493,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）萨克拉门托站",
+            "en": "National Jacky Liang Day — Sacramento",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 새크라멘토"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "11:00–12:30（PT）",
+            "en": "11:00–12:30 (PT)",
+            "ko": "11:00–12:30(PT)"
+          },
+          "venue": {
+            "zh": "加州州议会大厦西侧台阶，1315 10th St",
+            "en": "California State Capitol, West Steps, 1315 10th St",
+            "ko": "캘리포니아 주의사당 서쪽 계단, 1315 10th St"
+          },
+          "org": {
+            "zh": "OCA Sacramento、APAPA、Asian American Unity Coalition、Sacramento Chinese Culture Foundation 等团体",
+            "en": "OCA Sacramento, APAPA, Asian American Unity Coalition, Sacramento Chinese Culture Foundation and other groups",
+            "ko": "OCA Sacramento, APAPA, Asian American Unity Coalition, Sacramento Chinese Culture Foundation 등 단체"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "tallahassee",
+      "name": {
+        "zh": "塔拉哈西（佛罗里达）",
+        "en": "Tallahassee, Florida",
+        "ko": "플로리다 탤러해시"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 30.438,
+      "lng": -84.281,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）塔拉哈西站",
+            "en": "National Jacky Liang Day — Tallahassee",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 탤러해시"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "10:00–12:00（ET）",
+            "en": "10:00–12:00 (ET)",
+            "ko": "10:00–12:00(ET)"
+          },
+          "venue": {
+            "zh": "佛州历史州议会大厦博物馆前广场，400 S Monroe St",
+            "en": "Florida Historic Capitol Museum, front plaza, 400 S Monroe St",
+            "ko": "플로리다 역사 의사당 박물관 앞 광장, 400 S Monroe St"
+          },
+          "org": {
+            "zh": "FAAJA 北部分会、塔拉哈西华人协会",
+            "en": "FAAJA North Chapter and the Chinese American Association of Tallahassee",
+            "ko": "FAAJA 북부 지부, 탤러해시 화인협회"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "detroit",
+      "name": {
+        "zh": "底特律（密歇根）",
+        "en": "Detroit, Michigan",
+        "ko": "미시간 디트로이트"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 42.329,
+      "lng": -83.045,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）底特律站",
+            "en": "National Jacky Liang Day — Detroit",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 디트로이트"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "13:00（ET）",
+            "en": "13:00 (ET)",
+            "ko": "13:00(ET)"
+          },
+          "venue": {
+            "zh": "Spirit Plaza，2 Woodward Ave",
+            "en": "Spirit Plaza, 2 Woodward Ave",
+            "ko": "Spirit Plaza, 2 Woodward Ave"
+          },
+          "org": {
+            "zh": "当地华人社区；联系方式见 UCA 页面（微信公众联络号 DetroitACA）",
+            "en": "Local Chinese community; contact via the UCA page (WeChat contact: DetroitACA)",
+            "ko": "현지 중국계 커뮤니티; UCA 페이지 연락처(위챗: DetroitACA)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "burlingtonvt",
+      "name": {
+        "zh": "伯灵顿（佛蒙特）",
+        "en": "Burlington, Vermont",
+        "ko": "버몬트 벌링턴"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 44.476,
+      "lng": -73.213,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）伯灵顿（佛蒙特）站",
+            "en": "National Jacky Liang Day — Burlington, Vermont",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 벌링턴"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "10:00–12:00（ET）",
+            "en": "10:00–12:00 (ET)",
+            "ko": "10:00–12:00(ET)"
+          },
+          "venue": {
+            "zh": "伯灵顿市政厅，149 Church St",
+            "en": "Burlington City Hall, 149 Church St",
+            "ko": "벌링턴 시청, 149 Church St"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 列出（National Jacky Liang Day 响应城市）",
+            "en": "Listed by United Chinese Americans (UCA) (part of National Jacky Liang Day)",
+            "ko": "미국화인연맹 UCA 등재(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "baskingridge",
+      "name": {
+        "zh": "新泽西 Basking Ridge",
+        "en": "Basking Ridge, New Jersey",
+        "ko": "뉴저지 배스킹리지"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 40.706,
+      "lng": -74.549,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）Basking Ridge站",
+            "en": "National Jacky Liang Day — Basking Ridge, New Jersey",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 배스킹리지"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "14:00–15:00（ET）",
+            "en": "14:00–15:00 (ET)",
+            "ko": "14:00–15:00(ET)"
+          },
+          "venue": {
+            "zh": "Pleasant Valley Park，3405 Valley Road",
+            "en": "Pleasant Valley Park, 3405 Valley Road",
+            "ko": "Pleasant Valley Park, 3405 Valley Road"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 列出（National Jacky Liang Day 响应城市）",
+            "en": "Listed by United Chinese Americans (UCA) (part of National Jacky Liang Day)",
+            "ko": "미국화인연맹 UCA 등재(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "montclair",
+      "name": {
+        "zh": "新泽西 Montclair",
+        "en": "Montclair, New Jersey",
+        "ko": "뉴저지 몽클레어"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 40.826,
+      "lng": -74.209,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "新泽西梁杰财悼念活动（Montclair）",
+            "en": "New Jersey memorial for Jacky Liang (Montclair)",
+            "ko": "뉴저지 재키 량 추모 행사(몽클레어)"
+          },
+          "date": {
+            "zh": "12月15日（二）",
+            "en": "Tue, Dec 15",
+            "ko": "12월 15일(화)"
+          },
+          "time": {
+            "zh": "19:30–21:00（ET）",
+            "en": "19:30–21:00 (ET)",
+            "ko": "19:30–21:00(ET)"
+          },
+          "venue": {
+            "zh": "Montclair 市中心（报名 RSVP 后告知具体地址）",
+            "en": "Downtown Montclair (exact address after RSVP)",
+            "ko": "몽클레어 다운타운(RSVP 후 주소 안내)"
+          },
+          "org": {
+            "zh": "新泽西华人联合总会（UCAANJ）、OCA 新泽西分会、Montclair State University 等多家团体",
+            "en": "UCAANJ, OCA Advocate New Jersey Chapter, Montclair State University and other groups",
+            "ko": "UCAANJ, OCA 뉴저지 지부, 몽클레어 주립대 등 여러 단체"
+          },
+          "join": {
+            "zh": "需在 UCA 页面 RSVP 获取地址",
+            "en": "RSVP via the UCA page to get the address",
+            "ko": "UCA 페이지에서 RSVP 후 주소 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "longisland",
+      "name": {
+        "zh": "长岛 Great Neck · Mineola（纽约州）",
+        "en": "Long Island: Great Neck · Mineola, New York",
+        "ko": "롱아일랜드 그레이트넥 · 미니올라(뉴욕주)"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 40.77,
+      "lng": -73.68,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "拿骚县梁杰财悼念集会（Mineola）",
+            "en": "Nassau County memorial rally for Jacky Liang (Mineola)",
+            "ko": "나소 카운티 재키 량 추모 집회(미니올라)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "12:00（ET）",
+            "en": "12:00 (ET)",
+            "ko": "12:00(ET)"
+          },
+          "venue": {
+            "zh": "Theodore Roosevelt Executive & Legislative Building，1550 Franklin Avenue, Mineola",
+            "en": "Theodore Roosevelt Executive & Legislative Building, 1550 Franklin Avenue, Mineola",
+            "ko": "Theodore Roosevelt Executive & Legislative Building, 1550 Franklin Avenue, Mineola"
+          },
+          "org": {
+            "zh": "拿骚县县长办公室发起",
+            "en": "Organized by the Nassau County Executive's office",
+            "ko": "나소 카운티 행정관 사무실 주최"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "Great Neck 梁杰财悼念集会",
+            "en": "Great Neck memorial rally for Jacky Liang",
+            "ko": "그레이트넥 재키 량 추모 집회"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "16:30–18:00（ET）",
+            "en": "16:30–18:00 (ET)",
+            "ko": "16:30–18:00(ET)"
+          },
+          "venue": {
+            "zh": "Firefighters Park，30 Grace Ave, Great Neck",
+            "en": "Firefighters Park, 30 Grace Ave, Great Neck",
+            "ko": "Firefighters Park, 30 Grace Ave, Great Neck"
+          },
+          "org": {
+            "zh": "Great Neck 华人协会等长岛多个华人社区团体，当地民选官员参与",
+            "en": "Great Neck Chinese Association and other Long Island Chinese American groups, with local elected officials",
+            "ko": "그레이트넥 화인협회 등 롱아일랜드 중국계 단체, 지역 선출직 공무원 참여"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "scarsdale",
+      "name": {
+        "zh": "Scarsdale（纽约州威彻斯特）",
+        "en": "Scarsdale (Westchester, New York)",
+        "ko": "스카스데일(뉴욕주 웨스트체스터)"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 41.005,
+      "lng": -73.785,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "威彻斯特县梁杰财悼念会",
+            "en": "Westchester County vigil and commemoration for Jacky Liang",
+            "ko": "웨스트체스터 카운티 재키 량 추모식"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "13:30–15:30（ET）",
+            "en": "13:30–15:30 (ET)",
+            "ko": "13:30–15:30(ET)"
+          },
+          "venue": {
+            "zh": "Chase Park，32 Chase Rd, Scarsdale",
+            "en": "Chase Park, 32 Chase Rd, Scarsdale",
+            "ko": "Chase Park, 32 Chase Rd, Scarsdale"
+          },
+          "org": {
+            "zh": "Westchester County Vigil & Commemoration",
+            "en": "Westchester County Vigil & Commemoration",
+            "ko": "Westchester County Vigil & Commemoration"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "nashville",
+      "name": {
+        "zh": "纳什维尔（田纳西）",
+        "en": "Nashville, Tennessee",
+        "ko": "테네시 내슈빌"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 36.083,
+      "lng": -86.727,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）纳什维尔站",
+            "en": "National Jacky Liang Day — Nashville",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 내슈빌"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "14:00–15:00（CT）",
+            "en": "14:00–15:00 (CT)",
+            "ko": "14:00–15:00(CT)"
+          },
+          "venue": {
+            "zh": "蜀香园 Sichuan Hot Pot & Asian Cuisine，5680 Nolensville Pike",
+            "en": "Sichuan Hot Pot & Asian Cuisine (蜀香园), 5680 Nolensville Pike",
+            "ko": "蜀香园 Sichuan Hot Pot & Asian Cuisine, 5680 Nolensville Pike"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA、大纳城华人协会（GNCA）",
+            "en": "United Chinese Americans (UCA) and the Greater Nashville Chinese Association (GNCA)",
+            "ko": "미국화인연맹 UCA, 대내슈빌 화인협회(GNCA)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "kelowna",
+      "name": {
+        "zh": "基洛纳（加拿大 BC 省）",
+        "en": "Kelowna, British Columbia",
+        "ko": "브리티시컬럼비아 켈로나"
+      },
+      "country": {
+        "zh": "加拿大",
+        "en": "Canada",
+        "ko": "캐나다"
+      },
+      "region": "na",
+      "lat": 49.888,
+      "lng": -119.496,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "基洛纳梁杰财烛光悼念会",
+            "en": "Kelowna vigil for Jacky Liang",
+            "ko": "켈로나 재키 량 추모 촛불집회"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "11:00（PT）",
+            "en": "11:00 (PT)",
+            "ko": "11:00(PT)"
+          },
+          "venue": {
+            "zh": "Ben Lee Park，Kelowna",
+            "en": "Ben Lee Park, Kelowna",
+            "ko": "Ben Lee Park, 켈로나"
+          },
+          "org": {
+            "zh": "OCCA Communities Association 发起，多个当地文化团体参加",
+            "en": "Organized by OCCA Communities Association, joined by several local cultural groups",
+            "ko": "OCCA Communities Association 주최, 여러 지역 문화 단체 참여"
+          },
+          "join": {
+            "zh": "现场参加，欢迎所有人；建议穿黑色，可带鲜花或白色蜡烛（现场也提供）",
+            "en": "Open to everyone; wear black, bring flowers or a white candle (some provided on site)",
+            "ko": "누구나 참석 가능; 검은 옷 권장, 꽃이나 흰 촛불 지참(현장 제공도 있음)"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kelowna groups unite for vigil honouring father killed in NYC attack",
+          "site": "Kelowna Capital News",
+          "href": "https://kelownacapnews.com/2026/12/09/kelowna-groups-unite-for-vigil-honouring-father-killed-in-nyc-attack/"
+        },
+        {
+          "title": "Okanagan invited to Kelowna vigil for Jacky Liang",
+          "site": "Castanet",
+          "href": "https://www.castanet.net/edition/news-story-640570-1-.htm"
+        }
+      ]
     }
   ],
   "footer": {
@@ -6895,9 +7738,9 @@
                 "ko": "토니 문, 12/12 뉴욕 집회 참석 가능성 언급"
               },
               "text": {
-                "zh": "1992 年洛杉矶骚乱“屋顶上的韩国人”亲历者 Tony Moon 在 X 上问中文圈是否希望他去纽约集会讲几句，并请网友提供机票、住处和联络人；随后称“很有可能”12/12 到纽约。详见下方“Tony Moon”。他是否获主办方邀请或成行，待核实。 12月9日更新：协调人发帖称行程已敲定，他将在 12月12日新泽西 Princeton 集会上发言（见地图 Princeton）。",
-                "en": "Tony Moon, one of the “Rooftop Koreans” of the 1992 Los Angeles riots, asked Chinese-language X users whether they want him to speak at the New York rally and asked for a plane ticket, lodging and contacts; later he said there is a “high probability” he will be in New York on 12/12. See “Tony Moon” below. Whether organizers invited him or he goes is unverified. Update Dec 9: a coordinator posted that the trip is confirmed and he will speak at the Dec 12 rally in Princeton, NJ (see Princeton on the map).",
-                "ko": "1992년 LA 폭동 당시 ‘지붕 위의 한국인’ 중 한 명인 토니 문(Tony Moon)은 X에서 중국어권 이용자들에게 뉴욕 집회에서 발언해 주길 원하는지 묻고 항공권, 숙소, 연락처를 요청했으며, 이후 12/12 뉴욕에 갈 가능성이 “높다”고 밝혔습니다. 아래 ‘Tony Moon’ 참고. 주최 측 초청 여부와 실제 참석은 확인이 필요합니다. 12월 9일 업데이트: 코디네이터가 일정이 확정됐으며 12월 12일 뉴저지 프린스턴 집회에서 발언한다고 게시했습니다(지도의 프린스턴 참조)."
+                "zh": "1992 年洛杉矶骚乱“屋顶上的韩国人”亲历者 Tony Moon 在 X 上问中文圈是否希望他去纽约集会讲几句，并请网友提供机票、住处和联络人；随后称“很有可能”12/12 到纽约。详见下方“Tony Moon”。他是否获主办方邀请或成行，待核实。 12月9日更新：协调人发帖称行程已敲定，他将在 12月12日新泽西 Princeton 集会上发言（见地图 Princeton）。 12月10日更新：Tony Moon 本人发帖称未获准在 Princeton 和布鲁克林两场活动上发言，此行取消。",
+                "en": "Tony Moon, one of the “Rooftop Koreans” of the 1992 Los Angeles riots, asked Chinese-language X users whether they want him to speak at the New York rally and asked for a plane ticket, lodging and contacts; later he said there is a “high probability” he will be in New York on 12/12. See “Tony Moon” below. Whether organizers invited him or he goes is unverified. Update Dec 9: a coordinator posted that the trip is confirmed and he will speak at the Dec 12 rally in Princeton, NJ (see Princeton on the map). Update Dec 10: Tony Moon posted that he was not allowed to speak at the Princeton and Brooklyn events, and that the trip is off.",
+                "ko": "1992년 LA 폭동 당시 ‘지붕 위의 한국인’ 중 한 명인 토니 문(Tony Moon)은 X에서 중국어권 이용자들에게 뉴욕 집회에서 발언해 주길 원하는지 묻고 항공권, 숙소, 연락처를 요청했으며, 이후 12/12 뉴욕에 갈 가능성이 “높다”고 밝혔습니다. 아래 ‘Tony Moon’ 참고. 주최 측 초청 여부와 실제 참석은 확인이 필요합니다. 12월 9일 업데이트: 코디네이터가 일정이 확정됐으며 12월 12일 뉴저지 프린스턴 집회에서 발언한다고 게시했습니다(지도의 프린스턴 참조). 12월 10일 업데이트: Tony Moon은 Princeton과 브루클린 행사에서 발언이 허용되지 않아 방문이 취소됐다고 게시했다."
               },
               "links": [
                 {
@@ -7646,6 +8489,21 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-10 07:07（柏林时间）",
+        "en": "2026-12-10 07:07 (Berlin time)",
+        "ko": "2026-12-10 07:07(베를린 시간)"
+      },
+      "zh": "北美新增 12 个城市（据 UCA 页面和当地新闻）：亨茨维尔、钱德勒（大凤凰城）、萨克拉门托、塔拉哈西、底特律、伯灵顿（佛蒙特）、新泽西 Basking Ridge 与 Montclair（12月15日）、长岛 Great Neck · Mineola、Scarsdale（威彻斯特）、纳什维尔、加拿大基洛纳；芝加哥 12月12日华埠活动补充具体地点（Allen Lee Plaza, 13:00）；关键事件：Tony Moon 发帖称未获准在 Princeton 和布鲁克林活动发言，行程取消。",
+      "en": "North America adds 12 cities (per the UCA page and local news): Huntsville, Chandler (Greater Phoenix), Sacramento, Tallahassee, Detroit, Burlington (Vermont), Basking Ridge and Montclair (Dec 15) in New Jersey, Long Island's Great Neck · Mineola, Scarsdale (Westchester), Nashville, and Kelowna in Canada. Chicago's Dec 12 Chinatown event now has its venue (Allen Lee Plaza, 13:00). Key events: Tony Moon posted that he was not allowed to speak at the Princeton and Brooklyn events and the trip is off.",
+      "ko": "북미 12개 도시 추가(UCA 페이지·지역 뉴스 기준): 헌츠빌, 챈들러(피닉스 광역권), 새크라멘토, 탤러해시, 디트로이트, 벌링턴(버몬트), 뉴저지 배스킹리지·몽클레어(12월 15일), 롱아일랜드 그레이트넥·미니올라, 스카스데일(웨스트체스터), 내슈빌, 캐나다 켈로나. 시카고 12월 12일 차이나타운 행사 장소 확정(Allen Lee Plaza, 13:00). 주요 사건: Tony Moon이 Princeton·브루클린 행사 발언이 허용되지 않아 방문을 취소했다고 게시.",
+      "brief": {
+        "zh": "北美新增 12 城：萨克拉门托、底特律、纳什维尔、基洛纳等；\nTony Moon 行程取消",
+        "en": "12 new North American cities incl. Sacramento, Detroit, Nashville, Kelowna;\nTony Moon trip off",
+        "ko": "북미 12개 도시 추가: 새크라멘토·디트로이트·내슈빌·켈로나 등;\nTony Moon 방문 취소"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-09 21:25（柏林时间）",
